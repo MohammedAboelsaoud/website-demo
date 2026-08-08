@@ -1,0 +1,3085 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+
+  <meta
+    name="viewport"
+    content="width=device-width, initial-scale=1.0"
+  >
+
+  <title>
+    Muhammed Ashraf Aboelsaoud | English–Arabic Interpreter & Translator
+  </title>
+
+  <meta
+    name="description"
+    content="Portfolio of Muhammed Ashraf Aboelsaoud, a Cairo-based English–Arabic interpreter and translator with C1 English proficiency, a Computer Science background, interpreting experience through Lingotec, and international customer-facing experience."
+  >
+
+  <meta
+    name="keywords"
+    content="English Arabic interpreter, Arabic translator, interpreter Cairo, translator Egypt, consecutive interpreting, technical translation, educational translation, localization, Lingotec"
+  >
+
+  <meta name="author" content="Muhammed Ashraf Aboelsaoud">
+  <meta name="theme-color" content="#090b0f">
+
+  <meta
+    property="og:title"
+    content="Muhammed Ashraf Aboelsaoud | English–Arabic Interpreter & Translator"
+  >
+  <meta
+    property="og:description"
+    content="English–Arabic interpreting, technical translation, terminology research, localization awareness, and international customer-facing experience."
+  >
+  <meta property="og:type" content="website">
+
+  <meta
+    name="twitter:card"
+    content="summary"
+  >
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Muhammed Ashraf Aboelsaoud",
+    "jobTitle": "English–Arabic Interpreter & Translator",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Cairo",
+      "addressCountry": "EG"
+    },
+    "knowsLanguage": [
+      {
+        "@type": "Language",
+        "name": "Arabic"
+      },
+      {
+        "@type": "Language",
+        "name": "English"
+      }
+    ],
+    "knowsAbout": [
+      "English-Arabic Interpreting",
+      "Translation",
+      "Technical Translation",
+      "Terminology Research",
+      "Localization",
+      "Computer Science"
+    ]
+  }
+  </script>
+
+  <style>
+    /* =========================================================
+       BASE
+    ========================================================= */
+
+    :root {
+      --bg: #07090d;
+      --bg-soft: #0c0f14;
+      --surface: #10141b;
+      --surface-2: #151a22;
+      --surface-3: #1b212b;
+
+      --text: #f4f5f7;
+      --text-soft: #b9c0cb;
+      --text-muted: #7f8998;
+
+      --gold: #d7b56d;
+      --gold-soft: #efd59a;
+      --blue: #65a8ff;
+      --blue-bright: #3d93ff;
+
+      --line: rgba(255, 255, 255, 0.09);
+      --line-strong: rgba(255, 255, 255, 0.15);
+
+      --success: #5dd39e;
+      --danger: #ff7c7c;
+
+      --shadow:
+        0 25px 80px rgba(0, 0, 0, 0.35);
+
+      --container: 1180px;
+
+      --radius-sm: 12px;
+      --radius: 20px;
+      --radius-lg: 30px;
+
+      --transition:
+        180ms cubic-bezier(.2, .8, .2, 1);
+    }
+
+    *,
+    *::before,
+    *::after {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      scroll-padding-top: 100px;
+    }
+
+    body {
+      margin: 0;
+      min-width: 320px;
+
+      font-family:
+        Inter,
+        "Segoe UI",
+        Roboto,
+        Helvetica,
+        Arial,
+        sans-serif;
+
+      color: var(--text);
+      background:
+        radial-gradient(
+          circle at 85% 5%,
+          rgba(61, 147, 255, 0.08),
+          transparent 28rem
+        ),
+        radial-gradient(
+          circle at 8% 18%,
+          rgba(215, 181, 109, 0.06),
+          transparent 26rem
+        ),
+        var(--bg);
+
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    ::selection {
+      background: rgba(101, 168, 255, 0.25);
+      color: #fff;
+    }
+
+    img,
+    svg {
+      display: block;
+      max-width: 100%;
+    }
+
+    button,
+    input,
+    textarea {
+      font: inherit;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    button,
+    a {
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    :focus-visible {
+      outline: 3px solid rgba(101, 168, 255, 0.7);
+      outline-offset: 4px;
+    }
+
+    .container {
+      width: min(calc(100% - 40px), var(--container));
+      margin-inline: auto;
+    }
+
+    .section {
+      padding: 110px 0;
+      position: relative;
+    }
+
+    .section-alt {
+      background:
+        linear-gradient(
+          180deg,
+          rgba(255, 255, 255, 0.015),
+          rgba(255, 255, 255, 0)
+        );
+      border-top: 1px solid var(--line);
+      border-bottom: 1px solid var(--line);
+    }
+
+    .skip-link {
+      position: fixed;
+      z-index: 9999;
+      top: 16px;
+      left: 16px;
+
+      padding: 10px 16px;
+
+      color: #000;
+      background: #fff;
+
+      border-radius: 8px;
+
+      transform: translateY(-150%);
+      transition: transform var(--transition);
+    }
+
+    .skip-link:focus {
+      transform: translateY(0);
+    }
+
+    /* =========================================================
+       TYPOGRAPHY
+    ========================================================= */
+
+    .eyebrow {
+      margin: 0 0 14px;
+
+      color: var(--gold-soft);
+
+      font-size: 0.77rem;
+      font-weight: 700;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+    }
+
+    .section-heading {
+      max-width: 760px;
+      margin-bottom: 52px;
+    }
+
+    .section-heading h2 {
+      margin: 0;
+
+      font-size: clamp(2rem, 5vw, 3.5rem);
+      line-height: 1.08;
+      letter-spacing: -0.045em;
+    }
+
+    .section-heading p:not(.eyebrow) {
+      max-width: 680px;
+      margin: 20px 0 0;
+
+      color: var(--text-soft);
+
+      font-size: 1.05rem;
+    }
+
+    .accent {
+      color: var(--gold-soft);
+    }
+
+    .blue {
+      color: var(--blue);
+    }
+
+    /* =========================================================
+       NAVIGATION
+    ========================================================= */
+
+    .site-header {
+      position: fixed;
+      z-index: 1000;
+
+      top: 0;
+      left: 0;
+      width: 100%;
+
+      border-bottom: 1px solid transparent;
+
+      transition:
+        background var(--transition),
+        border-color var(--transition),
+        backdrop-filter var(--transition);
+    }
+
+    .site-header.scrolled {
+      background: rgba(7, 9, 13, 0.83);
+      border-color: var(--line);
+
+      backdrop-filter: blur(18px);
+      -webkit-backdrop-filter: blur(18px);
+    }
+
+    .nav {
+      min-height: 82px;
+
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+
+      gap: 24px;
+    }
+
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 12px;
+
+      font-weight: 700;
+      letter-spacing: -0.02em;
+    }
+
+    .brand-mark {
+      width: 40px;
+      height: 40px;
+
+      display: grid;
+      place-items: center;
+
+      border: 1px solid rgba(215, 181, 109, 0.35);
+      border-radius: 12px;
+
+      color: var(--gold-soft);
+
+      background:
+        linear-gradient(
+          145deg,
+          rgba(215, 181, 109, 0.12),
+          rgba(101, 168, 255, 0.06)
+        );
+
+      font-size: 0.85rem;
+      letter-spacing: 0;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 5px;
+    }
+
+    .nav-links a {
+      padding: 9px 11px;
+
+      color: var(--text-soft);
+
+      font-size: 0.88rem;
+      font-weight: 600;
+
+      border-radius: 9px;
+
+      transition:
+        color var(--transition),
+        background var(--transition);
+    }
+
+    .nav-links a:hover,
+    .nav-links a[aria-current="true"] {
+      color: #fff;
+      background: rgba(255, 255, 255, 0.055);
+    }
+
+    .nav-links .nav-cta {
+      margin-left: 6px;
+
+      color: #080a0d;
+      background: var(--gold-soft);
+
+      padding-inline: 16px;
+    }
+
+    .nav-links .nav-cta:hover {
+      color: #000;
+      background: #ffe0a0;
+    }
+
+    .nav-toggle {
+      width: 44px;
+      height: 44px;
+
+      display: none;
+      place-items: center;
+
+      color: var(--text);
+      background: var(--surface);
+
+      border: 1px solid var(--line);
+      border-radius: 12px;
+
+      cursor: pointer;
+    }
+
+    .nav-toggle svg {
+      width: 21px;
+      height: 21px;
+    }
+
+    /* =========================================================
+       BUTTONS
+    ========================================================= */
+
+    .button-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    .btn {
+      min-height: 50px;
+
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+
+      padding: 12px 20px;
+
+      border: 1px solid transparent;
+      border-radius: 13px;
+
+      font-size: 0.91rem;
+      font-weight: 700;
+
+      cursor: pointer;
+
+      transition:
+        transform var(--transition),
+        color var(--transition),
+        background var(--transition),
+        border-color var(--transition);
+    }
+
+    .btn:hover {
+      transform: translateY(-2px);
+    }
+
+    .btn-primary {
+      color: #080a0d;
+      background: linear-gradient(
+        135deg,
+        var(--gold-soft),
+        var(--gold)
+      );
+    }
+
+    .btn-primary:hover {
+      background: #f4d794;
+    }
+
+    .btn-secondary {
+      color: var(--text);
+      background: rgba(255, 255, 255, 0.045);
+      border-color: var(--line-strong);
+    }
+
+    .btn-secondary:hover {
+      border-color: rgba(101, 168, 255, 0.36);
+      background: rgba(101, 168, 255, 0.07);
+    }
+
+    .btn-blue {
+      color: white;
+
+      background: linear-gradient(
+        135deg,
+        #256ecc,
+        var(--blue-bright)
+      );
+    }
+
+    .btn svg {
+      width: 18px;
+      height: 18px;
+    }
+
+    .btn.is-disabled {
+      opacity: 0.45;
+      cursor: not-allowed;
+      transform: none;
+    }
+
+    /* =========================================================
+       HERO
+    ========================================================= */
+
+    .hero {
+      min-height: 100svh;
+
+      display: flex;
+      align-items: center;
+
+      padding: 145px 0 80px;
+
+      overflow: hidden;
+    }
+
+    .hero::before {
+      content: "";
+
+      position: absolute;
+      pointer-events: none;
+
+      width: 520px;
+      height: 520px;
+      right: -170px;
+      top: 120px;
+
+      border: 1px solid rgba(101, 168, 255, 0.12);
+      border-radius: 50%;
+
+      box-shadow:
+        0 0 0 65px rgba(101, 168, 255, 0.018),
+        0 0 0 130px rgba(215, 181, 109, 0.014);
+    }
+
+    .hero-grid {
+      position: relative;
+      z-index: 1;
+
+      display: grid;
+      grid-template-columns: minmax(0, 1.3fr) minmax(300px, 0.7fr);
+
+      align-items: center;
+      gap: 80px;
+    }
+
+    .availability {
+      width: fit-content;
+
+      display: inline-flex;
+      align-items: center;
+      gap: 9px;
+
+      margin-bottom: 24px;
+      padding: 7px 11px;
+
+      color: #c6d0dc;
+
+      background: rgba(255, 255, 255, 0.035);
+
+      border: 1px solid var(--line);
+      border-radius: 100px;
+
+      font-size: 0.78rem;
+      font-weight: 650;
+    }
+
+    .availability-dot {
+      width: 7px;
+      height: 7px;
+
+      background: var(--success);
+      border-radius: 50%;
+
+      box-shadow: 0 0 14px rgba(93, 211, 158, 0.7);
+    }
+
+    .hero h1 {
+      max-width: 850px;
+
+      margin: 0;
+
+      font-size: clamp(3.2rem, 8vw, 6.8rem);
+      line-height: 0.95;
+      letter-spacing: -0.065em;
+    }
+
+    .hero-role {
+      margin: 28px 0 0;
+
+      color: var(--gold-soft);
+
+      font-size: clamp(1.05rem, 2vw, 1.35rem);
+      font-weight: 650;
+    }
+
+    .hero-copy {
+      max-width: 710px;
+
+      margin: 22px 0 32px;
+
+      color: var(--text-soft);
+
+      font-size: clamp(1rem, 1.6vw, 1.14rem);
+    }
+
+    .hero-microcopy {
+      margin-top: 22px;
+
+      color: var(--text-muted);
+
+      font-size: 0.82rem;
+    }
+
+    .hero-panel {
+      position: relative;
+
+      padding: 32px;
+
+      background:
+        linear-gradient(
+          145deg,
+          rgba(255, 255, 255, 0.07),
+          rgba(255, 255, 255, 0.025)
+        );
+
+      border: 1px solid var(--line-strong);
+      border-radius: var(--radius-lg);
+
+      box-shadow: var(--shadow);
+
+      overflow: hidden;
+    }
+
+    .hero-panel::before {
+      content: "";
+
+      position: absolute;
+      inset: 0;
+
+      background:
+        radial-gradient(
+          circle at top right,
+          rgba(101, 168, 255, 0.12),
+          transparent 45%
+        );
+
+      pointer-events: none;
+    }
+
+    .profile-monogram {
+      position: relative;
+
+      width: 105px;
+      height: 105px;
+
+      display: grid;
+      place-items: center;
+
+      margin-bottom: 28px;
+
+      color: #111;
+
+      background: linear-gradient(
+        145deg,
+        var(--gold-soft),
+        var(--gold)
+      );
+
+      border-radius: 26px;
+
+      font-size: 2.1rem;
+      font-weight: 800;
+      letter-spacing: -0.06em;
+    }
+
+    .hero-panel h2 {
+      position: relative;
+
+      margin: 0 0 6px;
+
+      font-size: 1.35rem;
+      letter-spacing: -0.03em;
+    }
+
+    .hero-panel > p {
+      position: relative;
+
+      margin: 0 0 28px;
+      color: var(--text-muted);
+    }
+
+    .profile-facts {
+      position: relative;
+
+      display: grid;
+      gap: 0;
+
+      margin: 0;
+    }
+
+    .profile-fact {
+      display: grid;
+      grid-template-columns: 28px 1fr;
+
+      gap: 12px;
+
+      padding: 15px 0;
+
+      border-top: 1px solid var(--line);
+    }
+
+    .profile-fact dt {
+      display: none;
+    }
+
+    .profile-fact dd {
+      margin: 0;
+      color: var(--text-soft);
+
+      font-size: 0.92rem;
+    }
+
+    .fact-icon {
+      color: var(--blue);
+      font-weight: 800;
+    }
+
+    /* =========================================================
+       TRUST STRIP
+    ========================================================= */
+
+    .trust-strip {
+      border-top: 1px solid var(--line);
+      border-bottom: 1px solid var(--line);
+
+      background: rgba(255, 255, 255, 0.017);
+    }
+
+    .trust-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+    }
+
+    .trust-item {
+      padding: 30px 24px;
+
+      border-right: 1px solid var(--line);
+    }
+
+    .trust-item:last-child {
+      border-right: none;
+    }
+
+    .trust-value {
+      display: block;
+
+      margin-bottom: 5px;
+
+      color: #fff;
+
+      font-size: 1.12rem;
+      font-weight: 750;
+    }
+
+    .trust-label {
+      color: var(--text-muted);
+      font-size: 0.81rem;
+    }
+
+    /* =========================================================
+       ABOUT / COMPETENCIES
+    ========================================================= */
+
+    .about-grid {
+      display: grid;
+      grid-template-columns: 0.9fr 1.1fr;
+
+      gap: 80px;
+      align-items: start;
+    }
+
+    .about-copy {
+      color: var(--text-soft);
+      font-size: 1.06rem;
+    }
+
+    .about-copy p:first-child {
+      margin-top: 0;
+    }
+
+    .competency-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 12px;
+    }
+
+    .competency {
+      min-height: 108px;
+
+      padding: 21px;
+
+      background: var(--surface);
+
+      border: 1px solid var(--line);
+      border-radius: 16px;
+
+      transition:
+        border-color var(--transition),
+        transform var(--transition);
+    }
+
+    .competency:hover {
+      transform: translateY(-3px);
+      border-color: rgba(215, 181, 109, 0.25);
+    }
+
+    .competency strong {
+      display: block;
+      margin-bottom: 6px;
+    }
+
+    .competency span {
+      color: var(--text-muted);
+      font-size: 0.85rem;
+    }
+
+    /* =========================================================
+       SERVICES
+    ========================================================= */
+
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 16px;
+    }
+
+    .service-card {
+      min-height: 260px;
+
+      display: flex;
+      flex-direction: column;
+
+      padding: 28px;
+
+      background:
+        linear-gradient(
+          145deg,
+          rgba(255, 255, 255, 0.055),
+          rgba(255, 255, 255, 0.025)
+        );
+
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+
+      transition:
+        transform var(--transition),
+        border-color var(--transition),
+        background var(--transition);
+    }
+
+    .service-card:hover {
+      transform: translateY(-5px);
+
+      border-color: rgba(101, 168, 255, 0.25);
+
+      background:
+        linear-gradient(
+          145deg,
+          rgba(101, 168, 255, 0.075),
+          rgba(255, 255, 255, 0.025)
+        );
+    }
+
+    .service-number {
+      margin-bottom: auto;
+
+      color: var(--blue);
+
+      font-size: 0.78rem;
+      font-weight: 800;
+      letter-spacing: 0.13em;
+    }
+
+    .service-card h3 {
+      margin: 45px 0 10px;
+
+      font-size: 1.22rem;
+      letter-spacing: -0.025em;
+    }
+
+    .service-card p {
+      margin: 0;
+
+      color: var(--text-muted);
+
+      font-size: 0.91rem;
+    }
+
+    /* =========================================================
+       EXPERIENCE
+    ========================================================= */
+
+    .timeline {
+      max-width: 930px;
+    }
+
+    .timeline-item {
+      position: relative;
+
+      display: grid;
+      grid-template-columns: 205px 1fr;
+      gap: 44px;
+
+      padding: 36px 0;
+
+      border-top: 1px solid var(--line);
+    }
+
+    .timeline-item:last-child {
+      border-bottom: 1px solid var(--line);
+    }
+
+    .timeline-company {
+      color: var(--gold-soft);
+
+      font-size: 0.78rem;
+      font-weight: 750;
+      letter-spacing: 0.09em;
+      text-transform: uppercase;
+    }
+
+    .timeline-content h3 {
+      margin: 0 0 5px;
+
+      font-size: 1.35rem;
+      letter-spacing: -0.025em;
+    }
+
+    .timeline-subtitle {
+      margin: 0 0 17px;
+
+      color: var(--text-muted);
+
+      font-size: 0.89rem;
+    }
+
+    .timeline-content p {
+      margin: 0;
+
+      color: var(--text-soft);
+    }
+
+    .timeline-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+
+      margin-top: 20px;
+    }
+
+    .tag {
+      padding: 6px 10px;
+
+      color: #b8c1cc;
+
+      background: rgba(255, 255, 255, 0.035);
+
+      border: 1px solid var(--line);
+      border-radius: 100px;
+
+      font-size: 0.74rem;
+      font-weight: 650;
+    }
+
+    /* =========================================================
+       PORTFOLIO
+    ========================================================= */
+
+    .portfolio-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 18px;
+    }
+
+    .project {
+      position: relative;
+
+      min-height: 380px;
+
+      display: flex;
+      flex-direction: column;
+
+      padding: 34px;
+
+      background: var(--surface);
+
+      border: 1px solid var(--line);
+      border-radius: var(--radius-lg);
+
+      overflow: hidden;
+
+      transition:
+        transform var(--transition),
+        border-color var(--transition);
+    }
+
+    .project:hover {
+      transform: translateY(-4px);
+      border-color: rgba(215, 181, 109, 0.25);
+    }
+
+    .project::after {
+      content: "";
+
+      position: absolute;
+
+      width: 220px;
+      height: 220px;
+
+      right: -100px;
+      bottom: -100px;
+
+      border: 1px solid rgba(101, 168, 255, 0.12);
+      border-radius: 50%;
+
+      box-shadow:
+        0 0 0 45px rgba(101, 168, 255, 0.015);
+    }
+
+    .project-kicker {
+      position: relative;
+      z-index: 1;
+
+      color: var(--blue);
+
+      font-size: 0.76rem;
+      font-weight: 800;
+      letter-spacing: 0.13em;
+      text-transform: uppercase;
+    }
+
+    .project h3 {
+      position: relative;
+      z-index: 1;
+
+      margin: auto 0 14px;
+
+      max-width: 440px;
+
+      font-size: clamp(1.65rem, 3vw, 2.2rem);
+      line-height: 1.1;
+      letter-spacing: -0.04em;
+    }
+
+    .project p {
+      position: relative;
+      z-index: 1;
+
+      max-width: 510px;
+
+      margin: 0;
+
+      color: var(--text-muted);
+    }
+
+    .project-wide {
+      grid-column: 1 / -1;
+
+      min-height: 320px;
+    }
+
+    /* =========================================================
+       LANGUAGES / TECH
+    ========================================================= */
+
+    .skills-columns {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 18px;
+    }
+
+    .skill-panel {
+      padding: 32px;
+
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+    }
+
+    .skill-panel h3 {
+      margin: 0 0 25px;
+      font-size: 1.25rem;
+    }
+
+    .language-row {
+      margin-top: 22px;
+    }
+
+    .language-heading {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+
+      margin-bottom: 10px;
+    }
+
+    .language-heading span:first-child {
+      font-weight: 700;
+    }
+
+    .language-heading span:last-child {
+      color: var(--text-muted);
+      font-size: 0.8rem;
+    }
+
+    .meter {
+      height: 6px;
+
+      background: var(--surface-3);
+
+      border-radius: 20px;
+      overflow: hidden;
+    }
+
+    .meter-fill {
+      height: 100%;
+
+      background: linear-gradient(
+        90deg,
+        var(--gold),
+        var(--blue)
+      );
+
+      border-radius: inherit;
+    }
+
+    .tech-list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 9px;
+    }
+
+    .tech-list span {
+      padding: 10px 12px;
+
+      color: var(--text-soft);
+      background: rgba(255, 255, 255, 0.035);
+
+      border: 1px solid var(--line);
+      border-radius: 10px;
+
+      font-size: 0.84rem;
+    }
+
+    /* =========================================================
+       TESTIMONIALS
+    ========================================================= */
+
+    .testimonial-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 16px;
+    }
+
+    .testimonial-placeholder {
+      min-height: 230px;
+
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+
+      padding: 27px;
+
+      background: rgba(255, 255, 255, 0.025);
+
+      border: 1px dashed rgba(255, 255, 255, 0.16);
+      border-radius: var(--radius);
+    }
+
+    .quote-mark {
+      color: var(--gold);
+      font-size: 2rem;
+      line-height: 1;
+    }
+
+    .testimonial-placeholder p {
+      color: var(--text-muted);
+    }
+
+    .feedback-label {
+      color: var(--text-soft);
+
+      font-size: 0.76rem;
+      font-weight: 750;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+    }
+
+    /* =========================================================
+       CTA
+    ========================================================= */
+
+    .cta-panel {
+      display: grid;
+      grid-template-columns: 1fr auto;
+
+      align-items: center;
+      gap: 40px;
+
+      padding: 52px;
+
+      background:
+        radial-gradient(
+          circle at 95% 0,
+          rgba(101, 168, 255, 0.15),
+          transparent 40%
+        ),
+        linear-gradient(
+          145deg,
+          #15191f,
+          #0f1217
+        );
+
+      border: 1px solid var(--line-strong);
+      border-radius: var(--radius-lg);
+
+      box-shadow: var(--shadow);
+    }
+
+    .cta-panel h2 {
+      margin: 0;
+
+      font-size: clamp(2rem, 4vw, 3rem);
+      letter-spacing: -0.045em;
+      line-height: 1.08;
+    }
+
+    .cta-panel p {
+      max-width: 660px;
+
+      margin: 16px 0 0;
+
+      color: var(--text-soft);
+    }
+
+    /* =========================================================
+       CONTACT
+    ========================================================= */
+
+    .contact-grid {
+      display: grid;
+      grid-template-columns: 0.8fr 1.2fr;
+
+      gap: 80px;
+    }
+
+    .contact-details {
+      display: grid;
+      gap: 12px;
+
+      margin-top: 34px;
+    }
+
+    .contact-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 14px;
+
+      padding: 16px 0;
+
+      border-bottom: 1px solid var(--line);
+    }
+
+    .contact-icon {
+      width: 36px;
+      height: 36px;
+
+      display: grid;
+      place-items: center;
+      flex: 0 0 auto;
+
+      color: var(--blue);
+
+      background: rgba(101, 168, 255, 0.07);
+      border-radius: 10px;
+    }
+
+    .contact-item small {
+      display: block;
+
+      margin-bottom: 2px;
+
+      color: var(--text-muted);
+      font-size: 0.74rem;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+    }
+
+    .contact-item strong {
+      color: var(--text-soft);
+      font-size: 0.91rem;
+    }
+
+    .contact-form {
+      padding: 34px;
+
+      background: var(--surface);
+
+      border: 1px solid var(--line);
+      border-radius: var(--radius-lg);
+    }
+
+    .form-row {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 14px;
+    }
+
+    .field {
+      margin-bottom: 16px;
+    }
+
+    .field label {
+      display: block;
+
+      margin-bottom: 7px;
+
+      color: var(--text-soft);
+
+      font-size: 0.81rem;
+      font-weight: 650;
+    }
+
+    .field input,
+    .field textarea {
+      width: 100%;
+
+      color: #fff;
+      background: #0b0e13;
+
+      border: 1px solid var(--line-strong);
+      border-radius: 12px;
+
+      padding: 13px 14px;
+
+      outline: none;
+
+      transition:
+        border-color var(--transition),
+        box-shadow var(--transition);
+    }
+
+    .field textarea {
+      min-height: 145px;
+      resize: vertical;
+    }
+
+    .field input:focus,
+    .field textarea:focus {
+      border-color: rgba(101, 168, 255, 0.65);
+
+      box-shadow:
+        0 0 0 3px rgba(101, 168, 255, 0.08);
+    }
+
+    .form-status {
+      min-height: 24px;
+
+      margin: 13px 0 0;
+
+      color: var(--text-muted);
+
+      font-size: 0.83rem;
+    }
+
+    .form-status.error {
+      color: var(--danger);
+    }
+
+    /* =========================================================
+       FOOTER
+    ========================================================= */
+
+    footer {
+      padding: 34px 0;
+
+      border-top: 1px solid var(--line);
+    }
+
+    .footer-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+
+      gap: 20px;
+
+      color: var(--text-muted);
+
+      font-size: 0.82rem;
+    }
+
+    .footer-links {
+      display: flex;
+      gap: 16px;
+    }
+
+    .footer-links a:hover {
+      color: var(--text);
+    }
+
+    /* =========================================================
+       REVEAL
+    ========================================================= */
+
+    .reveal {
+      opacity: 0;
+      transform: translateY(20px);
+
+      transition:
+        opacity 650ms ease,
+        transform 650ms ease;
+    }
+
+    .reveal.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* =========================================================
+       RESPONSIVE
+    ========================================================= */
+
+    @media (max-width: 980px) {
+      .section {
+        padding: 85px 0;
+      }
+
+      .hero-grid,
+      .about-grid,
+      .contact-grid {
+        grid-template-columns: 1fr;
+        gap: 48px;
+      }
+
+      .hero {
+        padding-top: 130px;
+      }
+
+      .hero-panel {
+        max-width: 620px;
+      }
+
+      .services-grid,
+      .testimonial-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .trust-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .trust-item:nth-child(2) {
+        border-right: none;
+      }
+
+      .trust-item:nth-child(-n + 2) {
+        border-bottom: 1px solid var(--line);
+      }
+
+      .cta-panel {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    @media (max-width: 800px) {
+      .nav-toggle {
+        display: grid;
+      }
+
+      .nav-links {
+        position: fixed;
+
+        top: 72px;
+        left: 20px;
+        right: 20px;
+
+        display: grid;
+        gap: 4px;
+
+        padding: 14px;
+
+        background: rgba(12, 15, 20, 0.98);
+
+        border: 1px solid var(--line-strong);
+        border-radius: 17px;
+
+        box-shadow: var(--shadow);
+
+        transform:
+          translateY(-12px)
+          scale(0.98);
+
+        opacity: 0;
+        visibility: hidden;
+        pointer-events: none;
+
+        transition:
+          opacity var(--transition),
+          transform var(--transition),
+          visibility var(--transition);
+      }
+
+      .nav-links.open {
+        opacity: 1;
+        visibility: visible;
+        pointer-events: auto;
+
+        transform:
+          translateY(0)
+          scale(1);
+      }
+
+      .nav-links a {
+        padding: 12px;
+      }
+
+      .nav-links .nav-cta {
+        margin: 4px 0 0;
+      }
+
+      .portfolio-grid,
+      .skills-columns {
+        grid-template-columns: 1fr;
+      }
+
+      .project-wide {
+        grid-column: auto;
+      }
+
+      .timeline-item {
+        grid-template-columns: 1fr;
+        gap: 12px;
+      }
+    }
+
+    @media (max-width: 620px) {
+      .container {
+        width: min(calc(100% - 28px), var(--container));
+      }
+
+      .section {
+        padding: 72px 0;
+      }
+
+      .hero {
+        min-height: auto;
+      }
+
+      .hero h1 {
+        font-size: clamp(3rem, 17vw, 4.9rem);
+      }
+
+      .hero-panel {
+        padding: 25px;
+      }
+
+      .services-grid,
+      .testimonial-grid,
+      .competency-grid,
+      .form-row {
+        grid-template-columns: 1fr;
+      }
+
+      .trust-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .trust-item {
+        border-right: none;
+        border-bottom: 1px solid var(--line);
+      }
+
+      .trust-item:last-child {
+        border-bottom: none;
+      }
+
+      .project {
+        min-height: 320px;
+        padding: 26px;
+      }
+
+      .cta-panel {
+        padding: 32px 25px;
+      }
+
+      .contact-form {
+        padding: 24px;
+      }
+
+      .button-row .btn {
+        width: 100%;
+      }
+
+      .footer-row {
+        align-items: flex-start;
+        flex-direction: column;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html {
+        scroll-behavior: auto;
+      }
+
+      *,
+      *::before,
+      *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+      }
+
+      .reveal {
+        opacity: 1;
+        transform: none;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <a class="skip-link" href="#main">
+    Skip to main content
+  </a>
+
+  <!-- =======================================================
+       HEADER
+  ======================================================== -->
+
+  <header class="site-header" id="siteHeader">
+    <div class="container nav">
+
+      <a class="brand" href="#home" aria-label="Muhammed Ashraf home">
+        <span class="brand-mark" aria-hidden="true">MA</span>
+        <span>Muhammed Ashraf</span>
+      </a>
+
+      <button
+        class="nav-toggle"
+        id="navToggle"
+        type="button"
+        aria-label="Open navigation"
+        aria-expanded="false"
+        aria-controls="navigation"
+      >
+        <svg
+          viewBox="0 0 24 24"
+          aria-hidden="true"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="2"
+        >
+          <path d="M4 7h16M4 12h16M4 17h16"/>
+        </svg>
+      </button>
+
+      <nav
+        class="nav-links"
+        id="navigation"
+        aria-label="Primary navigation"
+      >
+        <a href="#about">About</a>
+        <a href="#services">Services</a>
+        <a href="#experience">Experience</a>
+        <a href="#portfolio">Portfolio</a>
+        <a href="#testimonials">Testimonials</a>
+        <a class="nav-cta" href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <!-- =====================================================
+         HERO
+    ====================================================== -->
+
+    <section class="hero section" id="home">
+      <div class="container hero-grid">
+
+        <div class="hero-content reveal">
+          <div class="availability">
+            <span class="availability-dot" aria-hidden="true"></span>
+            Cairo, Egypt · Open to professional opportunities
+          </div>
+
+          <p class="eyebrow">
+            English–Arabic Interpreter & Translator
+          </p>
+
+          <h1>
+            Language clarity
+            <span class="accent">meets</span>
+            technical thinking.
+          </h1>
+
+          <p class="hero-role">
+            English ↔ Arabic · Interpreting · Translation · Technology
+          </p>
+
+          <p class="hero-copy">
+            I’m Muhammed Ashraf Aboelsaoud, a Cairo-based
+            English–Arabic interpreter and translator combining
+            <strong>C1 English proficiency</strong>,
+            a <strong>Computer Science background</strong>,
+            project-based interpreting experience through Lingotec,
+            and international customer-facing experience supporting
+            European and U.S. clients.
+          </p>
+
+          <div class="button-row">
+            <a class="btn btn-primary" href="#contact">
+              Discuss an opportunity
+
+              <svg
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                aria-hidden="true"
+              >
+                <path d="M5 12h14M13 6l6 6-6 6"/>
+              </svg>
+            </a>
+
+            <a
+              class="btn btn-secondary"
+              href="assets/Muhammed_Ashraf_Interpreter_CV.pdf"
+              download
+            >
+              Download CV
+
+              <svg
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                aria-hidden="true"
+              >
+                <path d="M12 3v12m0 0 5-5m-5 5-5-5M5 21h14"/>
+              </svg>
+            </a>
+          </div>
+
+          <p class="hero-microcopy">
+            Available for interpreting, translation, localization-related
+            work, technology-focused roles, and international client support.
+          </p>
+        </div>
+
+        <aside
+          class="hero-panel reveal"
+          aria-label="Professional profile summary"
+        >
+          <div class="profile-monogram" aria-hidden="true">
+            MA
+          </div>
+
+          <h2>Muhammed Ashraf Aboelsaoud</h2>
+          <p>Cairo, Egypt</p>
+
+          <dl class="profile-facts">
+            <div class="profile-fact">
+              <dt>Language</dt>
+              <span class="fact-icon" aria-hidden="true">01</span>
+              <dd>
+                Arabic native communication with C1 English proficiency.
+              </dd>
+            </div>
+
+            <div class="profile-fact">
+              <dt>Specialization</dt>
+              <span class="fact-icon" aria-hidden="true">02</span>
+              <dd>
+                Consecutive interpreting, technical and educational
+                translation.
+              </dd>
+            </div>
+
+            <div class="profile-fact">
+              <dt>Background</dt>
+              <span class="fact-icon" aria-hidden="true">03</span>
+              <dd>
+                Computer Science foundation with strong technology
+                terminology awareness.
+              </dd>
+            </div>
+
+            <div class="profile-fact">
+              <dt>Client experience</dt>
+              <span class="fact-icon" aria-hidden="true">04</span>
+              <dd>
+                Professional communication with U.S. and European
+                customers.
+              </dd>
+            </div>
+          </dl>
+        </aside>
+      </div>
+    </section>
+
+    <!-- =====================================================
+         TRUST
+    ====================================================== -->
+
+    <div class="trust-strip" aria-label="Professional credentials">
+      <div class="container trust-grid">
+
+        <div class="trust-item">
+          <span class="trust-value">C1 English</span>
+          <span class="trust-label">
+            Advanced professional proficiency
+          </span>
+        </div>
+
+        <div class="trust-item">
+          <span class="trust-value">English ↔ Arabic</span>
+          <span class="trust-label">
+            Cross-language communication
+          </span>
+        </div>
+
+        <div class="trust-item">
+          <span class="trust-value">Computer Science</span>
+          <span class="trust-label">
+            Technical subject foundation
+          </span>
+        </div>
+
+        <div class="trust-item">
+          <span class="trust-value">International Support</span>
+          <span class="trust-label">
+            U.S. and European client exposure
+          </span>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- =====================================================
+         ABOUT
+    ====================================================== -->
+
+    <section class="section" id="about">
+      <div class="container">
+
+        <div class="section-heading reveal">
+          <p class="eyebrow">Professional profile</p>
+
+          <h2>
+            More than bilingual.
+            <span class="blue">Context-aware.</span>
+          </h2>
+        </div>
+
+        <div class="about-grid">
+
+          <div class="about-copy reveal">
+            <p>
+              My work sits at the intersection of language, technology,
+              and customer communication. I focus on transferring meaning
+              accurately while preserving context, intent, terminology,
+              and clarity across English and Arabic.
+            </p>
+
+            <p>
+              A Computer Science background supports my ability to
+              understand technical concepts and research specialized
+              terminology, while client-facing roles have strengthened
+              active listening, professionalism, adaptability, and
+              communication under real-world conditions.
+            </p>
+
+            <p>
+              I’m interested in opportunities where language accuracy,
+              cultural awareness, technology literacy, and dependable
+              client communication matter.
+            </p>
+          </div>
+
+          <div class="competency-grid reveal">
+
+            <div class="competency">
+              <strong>Consecutive Interpreting</strong>
+              <span>
+                Accurate English–Arabic meaning transfer with attention
+                to context and speaker intent.
+              </span>
+            </div>
+
+            <div class="competency">
+              <strong>Technical Translation</strong>
+              <span>
+                Technology-focused content supported by a Computer
+                Science foundation.
+              </span>
+            </div>
+
+            <div class="competency">
+              <strong>Terminology Research</strong>
+              <span>
+                Careful verification of terminology for consistency
+                and subject accuracy.
+              </span>
+            </div>
+
+            <div class="competency">
+              <strong>Client Communication</strong>
+              <span>
+                Professional interaction with international customers
+                and diverse communication styles.
+              </span>
+            </div>
+
+            <div class="competency">
+              <strong>Quality Awareness</strong>
+              <span>
+                Reviewing language for meaning, clarity, terminology,
+                tone, and consistency.
+              </span>
+            </div>
+
+            <div class="competency">
+              <strong>Localization Mindset</strong>
+              <span>
+                Awareness that effective translation requires cultural
+                and contextual adaptation—not word substitution.
+              </span>
+            </div>
+
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================
+         SERVICES
+    ====================================================== -->
+
+    <section class="section section-alt" id="services">
+      <div class="container">
+
+        <div class="section-heading reveal">
+          <p class="eyebrow">Services & capabilities</p>
+
+          <h2>
+            Language services built around
+            <span class="accent">accuracy and context.</span>
+          </h2>
+
+          <p>
+            Support for organizations, agencies, teams, educators, and
+            clients that need clear English–Arabic communication and
+            technology-aware language work.
+          </p>
+        </div>
+
+        <div class="services-grid">
+
+          <article class="service-card reveal">
+            <span class="service-number">01</span>
+            <h3>Consecutive Interpreting</h3>
+            <p>
+              English–Arabic consecutive interpretation focused on
+              faithful meaning, listening accuracy, terminology, and
+              professional communication.
+            </p>
+          </article>
+
+          <article class="service-card reveal">
+            <span class="service-number">02</span>
+            <h3>Technical Translation</h3>
+            <p>
+              Translation of technology and computing-related material
+              with attention to technical terminology and reader clarity.
+            </p>
+          </article>
+
+          <article class="service-card reveal">
+            <span class="service-number">03</span>
+            <h3>Educational Translation</h3>
+            <p>
+              Clear translation of learning material while preserving
+              explanations, concepts, structure, and instructional intent.
+            </p>
+          </article>
+
+          <article class="service-card reveal">
+            <span class="service-number">04</span>
+            <h3>Terminology Research</h3>
+            <p>
+              Research and validation of domain-specific terms to improve
+              consistency and reduce ambiguity across translated content.
+            </p>
+          </article>
+
+          <article class="service-card reveal">
+            <span class="service-number">05</span>
+            <h3>Quality Review</h3>
+            <p>
+              Language review focused on meaning accuracy, fluency,
+              terminology consistency, readability, and context.
+            </p>
+          </article>
+
+          <article class="service-card reveal">
+            <span class="service-number">06</span>
+            <h3>Localization Awareness</h3>
+            <p>
+              Consideration of cultural expectations and audience context
+              when adapting English content for Arabic-speaking users.
+            </p>
+          </article>
+
+          <article class="service-card reveal">
+            <span class="service-number">07</span>
+            <h3>Technology Communication</h3>
+            <p>
+              Support for work requiring an understanding of computing
+              concepts alongside strong English–Arabic communication.
+            </p>
+          </article>
+
+          <article class="service-card reveal">
+            <span class="service-number">08</span>
+            <h3>Customer Communication</h3>
+            <p>
+              International customer-facing communication informed by
+              experience supporting U.S. and European clients.
+            </p>
+          </article>
+
+          <article class="service-card reveal">
+            <span class="service-number">09</span>
+            <h3>Language + Tech Projects</h3>
+            <p>
+              Flexible support for projects that combine language,
+              terminology, technology concepts, documentation, and
+              end-user communication.
+            </p>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================
+         EXPERIENCE
+    ====================================================== -->
+
+    <section class="section" id="experience">
+      <div class="container">
+
+        <div class="section-heading reveal">
+          <p class="eyebrow">Professional experience</p>
+
+          <h2>
+            Language work backed by
+            <span class="blue">real client experience.</span>
+          </h2>
+        </div>
+
+        <div class="timeline">
+
+          <article class="timeline-item reveal">
+            <div>
+              <div class="timeline-company">
+                Lingotec
+              </div>
+            </div>
+
+            <div class="timeline-content">
+              <h3>Freelance Interpreter · Project-Based</h3>
+
+              <p class="timeline-subtitle">
+                English–Arabic interpreting
+              </p>
+
+              <p>
+                Project-based freelance interpreting experience requiring
+                attentive listening, rapid comprehension, accurate transfer
+                of meaning, terminology awareness, and professional
+                communication between English and Arabic.
+              </p>
+
+              <div class="timeline-tags">
+                <span class="tag">Interpreting</span>
+                <span class="tag">English–Arabic</span>
+                <span class="tag">Active Listening</span>
+                <span class="tag">Terminology</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="timeline-item reveal">
+            <div>
+              <div class="timeline-company">
+                Intelcia · Optimum USA
+              </div>
+            </div>
+
+            <div class="timeline-content">
+              <h3>Customer-Facing Support</h3>
+
+              <p class="timeline-subtitle">
+                U.S. client communication
+              </p>
+
+              <p>
+                Supported customer interactions associated with the U.S.
+                market, developing professional English communication,
+                active listening, issue clarification, adaptability,
+                and customer-service discipline.
+              </p>
+
+              <div class="timeline-tags">
+                <span class="tag">U.S. Clients</span>
+                <span class="tag">English Communication</span>
+                <span class="tag">Customer Support</span>
+                <span class="tag">Problem Solving</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="timeline-item reveal">
+            <div>
+              <div class="timeline-company">
+                Teleperformance · Uber Eats Europe
+              </div>
+            </div>
+
+            <div class="timeline-content">
+              <h3>Customer-Facing Support</h3>
+
+              <p class="timeline-subtitle">
+                European client environment
+              </p>
+
+              <p>
+                Worked in an international customer-service environment
+                supporting European-facing operations, reinforcing clear
+                communication, responsiveness, service awareness, and the
+                ability to work with customers across different contexts.
+              </p>
+
+              <div class="timeline-tags">
+                <span class="tag">European Market</span>
+                <span class="tag">International Clients</span>
+                <span class="tag">Customer Experience</span>
+                <span class="tag">Communication</span>
+              </div>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================
+         PORTFOLIO
+    ====================================================== -->
+
+    <section class="section section-alt" id="portfolio">
+      <div class="container">
+
+        <div class="section-heading reveal">
+          <p class="eyebrow">Selected work</p>
+
+          <h2>
+            Translation and interpreting with a
+            <span class="accent">technical edge.</span>
+          </h2>
+
+          <p>
+            Examples demonstrating the connection between language
+            capability and technology-oriented subject matter.
+          </p>
+        </div>
+
+        <div class="portfolio-grid">
+
+          <article class="project reveal">
+            <span class="project-kicker">
+              Technical / Educational Translation
+            </span>
+
+            <h3>
+              Java For Dummies
+            </h3>
+
+            <p>
+              Translation work involving programming concepts and
+              educational explanations, requiring attention to both
+              technical terminology and accessibility for the target
+              Arabic-speaking reader.
+            </p>
+          </article>
+
+          <article class="project reveal">
+            <span class="project-kicker">
+              Computer Science Translation
+            </span>
+
+            <h3>
+              Computer Organization and Architecture
+            </h3>
+
+            <p>
+              Translation work related to computer architecture concepts,
+              demanding careful interpretation of specialized computing
+              terminology and preservation of technical meaning.
+            </p>
+          </article>
+
+          <article class="project project-wide reveal">
+            <span class="project-kicker">
+              Technology-Concept Interpreting
+            </span>
+
+            <h3>
+              Explaining technology across languages.
+            </h3>
+
+            <p>
+              English–Arabic interpreting of technology-related concepts
+              supported by familiarity with computing terminology and a
+              Computer Science background—helping preserve both the
+              meaning of the speaker and the underlying technical idea.
+            </p>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================
+         LANGUAGES & SKILLS
+    ====================================================== -->
+
+    <section class="section" id="skills">
+      <div class="container">
+
+        <div class="section-heading reveal">
+          <p class="eyebrow">Languages & working knowledge</p>
+
+          <h2>
+            Communication strengthened by
+            <span class="blue">technical literacy.</span>
+          </h2>
+        </div>
+
+        <div class="skills-columns">
+
+          <div class="skill-panel reveal">
+            <h3>Languages</h3>
+
+            <div class="language-row">
+              <div class="language-heading">
+                <span>Arabic</span>
+                <span>Primary language</span>
+              </div>
+
+              <div class="meter" aria-hidden="true">
+                <div
+                  class="meter-fill"
+                  style="width: 100%"
+                ></div>
+              </div>
+            </div>
+
+            <div class="language-row">
+              <div class="language-heading">
+                <span>English</span>
+                <span>C1 proficiency</span>
+              </div>
+
+              <div class="meter" aria-hidden="true">
+                <div
+                  class="meter-fill"
+                  style="width: 86%"
+                ></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="skill-panel reveal">
+            <h3>Professional strengths</h3>
+
+            <div class="tech-list">
+              <span>English–Arabic Interpreting</span>
+              <span>Translation</span>
+              <span>Technical Terminology</span>
+              <span>Computer Science</span>
+              <span>Terminology Research</span>
+              <span>Quality Review</span>
+              <span>Localization Awareness</span>
+              <span>Customer Communication</span>
+              <span>Active Listening</span>
+              <span>Cross-Cultural Communication</span>
+              <span>Technology Concepts</span>
+              <span>Problem Solving</span>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================
+         TESTIMONIALS
+    ====================================================== -->
+
+    <section
+      class="section section-alt"
+      id="testimonials"
+    >
+      <div class="container">
+
+        <div class="section-heading reveal">
+          <p class="eyebrow">Testimonials</p>
+
+          <h2>
+            Client feedback,
+            <span class="accent">when available.</span>
+          </h2>
+
+          <p>
+            This section is intentionally prepared for verified feedback.
+            No testimonials have been invented or attributed without a
+            real client statement.
+          </p>
+        </div>
+
+        <div class="testimonial-grid">
+
+          <article class="testimonial-placeholder reveal">
+            <div class="quote-mark" aria-hidden="true">“</div>
+
+            <p>
+              Reserved for a verified interpretation or translation
+              client testimonial.
+            </p>
+
+            <span class="feedback-label">
+              Client feedback placeholder
+            </span>
+          </article>
+
+          <article class="testimonial-placeholder reveal">
+            <div class="quote-mark" aria-hidden="true">“</div>
+
+            <p>
+              Reserved for verified feedback relating to professionalism,
+              accuracy, communication, or delivery.
+            </p>
+
+            <span class="feedback-label">
+              Client feedback placeholder
+            </span>
+          </article>
+
+          <article class="testimonial-placeholder reveal">
+            <div class="quote-mark" aria-hidden="true">“</div>
+
+            <p>
+              Reserved for a verified recommendation from a client,
+              colleague, manager, or project partner.
+            </p>
+
+            <span class="feedback-label">
+              Recommendation placeholder
+            </span>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================
+         RECRUITER CTA
+    ====================================================== -->
+
+    <section class="section">
+      <div class="container">
+
+        <div class="cta-panel reveal">
+          <div>
+            <p class="eyebrow">
+              Recruiting or hiring?
+            </p>
+
+            <h2>
+              Looking for English–Arabic expertise with
+              technology awareness?
+            </h2>
+
+            <p>
+              I’m open to professional opportunities and freelance
+              projects involving interpreting, translation,
+              localization-related work, technology, or international
+              customer communication.
+            </p>
+          </div>
+
+          <div class="button-row">
+            <a class="btn btn-primary" href="#contact">
+              Get in touch
+            </a>
+
+            <a
+              class="btn btn-secondary"
+              href="assets/Muhammed_Ashraf_Interpreter_CV.pdf"
+              download
+            >
+              Download CV
+            </a>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- =====================================================
+         CONTACT
+    ====================================================== -->
+
+    <section class="section" id="contact">
+      <div class="container">
+
+        <div class="contact-grid">
+
+          <div class="reveal">
+
+            <p class="eyebrow">
+              Contact
+            </p>
+
+            <div class="section-heading">
+              <h2>
+                Start a
+                <span class="accent">conversation.</span>
+              </h2>
+
+              <p>
+                For employment opportunities, freelance projects,
+                translation assignments, or interpreting inquiries,
+                use the form or one of the contact options below.
+              </p>
+            </div>
+
+            <div class="contact-details">
+
+              <div class="contact-item">
+                <div class="contact-icon" aria-hidden="true">
+                  ◉
+                </div>
+
+                <div>
+                  <small>Location</small>
+                  <strong>Cairo, Egypt</strong>
+                </div>
+              </div>
+
+              <div class="contact-item">
+                <div class="contact-icon" aria-hidden="true">
+                  @
+                </div>
+
+                <div>
+                  <small>Email</small>
+
+                  <strong>
+                    <a
+                      id="emailDisplay"
+                      href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=muhammedaboelsaoud%40gmail.com"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                    >
+                      muhammedaboelsaoud@gmail.com
+                    </a>
+                  </strong>
+                </div>
+              </div>
+
+              <div class="contact-item">
+                <div class="contact-icon" aria-hidden="true">
+                  ☏
+                </div>
+
+                <div>
+                  <small>Phone</small>
+
+                  <strong>
+                    <a
+                      id="phoneDisplay"
+                      href="https://wa.me/201029350015"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                    >
+                      +20 102 935 0015
+                    </a>
+                  </strong>
+                </div>
+              </div>
+
+            </div>
+
+            <div
+              class="button-row"
+              style="margin-top: 26px"
+            >
+              <a
+                class="btn btn-secondary is-disabled"
+                id="emailButton"
+                href="#contact"
+                aria-disabled="true"
+              >
+                Email
+              </a>
+
+              <a
+                class="btn btn-secondary is-disabled"
+                id="whatsappButton"
+                href="#contact"
+                aria-disabled="true"
+              >
+                WhatsApp
+              </a>
+
+              <a
+                class="btn btn-secondary is-disabled"
+                id="linkedinButton"
+                href="#contact"
+                aria-disabled="true"
+              >
+                LinkedIn
+              </a>
+            </div>
+
+          </div>
+
+          <form
+            class="contact-form reveal"
+            id="contactForm"
+            novalidate
+          >
+            <div class="form-row">
+
+              <div class="field">
+                <label for="name">
+                  Your name
+                </label>
+
+                <input
+                  id="name"
+                  name="name"
+                  type="text"
+                  autocomplete="name"
+                  required
+                  maxlength="80"
+                >
+              </div>
+
+              <div class="field">
+                <label for="senderEmail">
+                  Your email
+                </label>
+
+                <input
+                  id="senderEmail"
+                  name="email"
+                  type="email"
+                  autocomplete="email"
+                  required
+                  maxlength="120"
+                >
+              </div>
+
+            </div>
+
+            <div class="field">
+              <label for="subject">
+                Subject
+              </label>
+
+              <input
+                id="subject"
+                name="subject"
+                type="text"
+                required
+                maxlength="120"
+                placeholder="Translation project, interpreting opportunity, recruitment..."
+              >
+            </div>
+
+            <div class="field">
+              <label for="message">
+                Message
+              </label>
+
+              <textarea
+                id="message"
+                name="message"
+                required
+                maxlength="2000"
+                placeholder="Tell me briefly about the opportunity or project."
+              ></textarea>
+            </div>
+
+            <button class="btn btn-blue" type="submit">
+              Send message
+
+              <svg
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                aria-hidden="true"
+              >
+                <path d="M22 2 11 13"/>
+                <path d="m22 2-7 20-4-9-9-4Z"/>
+              </svg>
+            </button>
+
+            <p
+              class="form-status"
+              id="formStatus"
+              role="status"
+              aria-live="polite"
+            ></p>
+          </form>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- =======================================================
+       FOOTER
+  ======================================================== -->
+
+  <footer>
+    <div class="container footer-row">
+
+      <div>
+        © <span id="currentYear"></span>
+        Muhammed Ashraf Aboelsaoud.
+        All rights reserved.
+      </div>
+
+      <div class="footer-links">
+        <a href="#home">Top</a>
+
+        <a
+          href="assets/Muhammed_Ashraf_Interpreter_CV.pdf"
+          download
+        >
+          CV
+        </a>
+      </div>
+
+    </div>
+  </footer>
+
+  <script>
+    "use strict";
+
+    /* =========================================================
+       PROFILE CONFIGURATION
+
+       Replace ONLY these empty values with the verified details
+       from Muhammed's CV/profile.
+
+       Phone:
+       Use international format, e.g. +201234567890.
+
+       LinkedIn:
+       Paste the complete verified public profile URL.
+
+       Do not add spaces to the WhatsApp phone number.
+    ========================================================= */
+
+    const PROFILE = Object.freeze({
+      email: "muhammedaboelsaoud@gmail.com",
+      phone: "+201029350015",
+      linkedin: "https://www.linkedin.com/in/muhammed-ashraf-aboelsaoud/",
+      cv: "assets/Muhammed_Ashraf_Interpreter_CV.pdf"
+    });
+
+    /* =========================================================
+       ELEMENT REFERENCES
+    ========================================================= */
+
+    const siteHeader =
+      document.getElementById("siteHeader");
+
+    const navToggle =
+      document.getElementById("navToggle");
+
+    const navigation =
+      document.getElementById("navigation");
+
+    const navLinks =
+      [...navigation.querySelectorAll('a[href^="#"]')];
+
+    const emailDisplay =
+      document.getElementById("emailDisplay");
+
+    const phoneDisplay =
+      document.getElementById("phoneDisplay");
+
+    const emailButton =
+      document.getElementById("emailButton");
+
+    const whatsappButton =
+      document.getElementById("whatsappButton");
+
+    const linkedinButton =
+      document.getElementById("linkedinButton");
+
+    const contactForm =
+      document.getElementById("contactForm");
+
+    const formStatus =
+      document.getElementById("formStatus");
+
+    /* =========================================================
+       HEADER SCROLL EFFECT
+    ========================================================= */
+
+    function updateHeader() {
+      siteHeader.classList.toggle(
+        "scrolled",
+        window.scrollY > 20
+      );
+    }
+
+    updateHeader();
+
+    window.addEventListener(
+      "scroll",
+      updateHeader,
+      { passive: true }
+    );
+
+    /* =========================================================
+       MOBILE NAVIGATION
+    ========================================================= */
+
+    function setMenuOpen(isOpen) {
+      navigation.classList.toggle("open", isOpen);
+
+      navToggle.setAttribute(
+        "aria-expanded",
+        String(isOpen)
+      );
+
+      navToggle.setAttribute(
+        "aria-label",
+        isOpen
+          ? "Close navigation"
+          : "Open navigation"
+      );
+    }
+
+    navToggle.addEventListener("click", () => {
+      const isOpen =
+        navToggle.getAttribute("aria-expanded") === "true";
+
+      setMenuOpen(!isOpen);
+    });
+
+    navLinks.forEach((link) => {
+      link.addEventListener("click", () => {
+        setMenuOpen(false);
+      });
+    });
+
+    document.addEventListener("keydown", (event) => {
+      if (event.key === "Escape") {
+        setMenuOpen(false);
+      }
+    });
+
+    document.addEventListener("click", (event) => {
+      const clickedInsideNavigation =
+        navigation.contains(event.target);
+
+      const clickedToggle =
+        navToggle.contains(event.target);
+
+      if (!clickedInsideNavigation && !clickedToggle) {
+        setMenuOpen(false);
+      }
+    });
+
+    /* =========================================================
+       ACTIVE NAVIGATION
+    ========================================================= */
+
+    const sections =
+      [...document.querySelectorAll("main section[id]")];
+
+    const sectionObserver = new IntersectionObserver(
+      (entries) => {
+        const visibleSections = entries
+          .filter((entry) => entry.isIntersecting)
+          .sort(
+            (a, b) =>
+              b.intersectionRatio -
+              a.intersectionRatio
+          );
+
+        if (!visibleSections.length) {
+          return;
+        }
+
+        const activeId =
+          visibleSections[0].target.id;
+
+        navLinks.forEach((link) => {
+          const href =
+            link.getAttribute("href");
+
+          link.removeAttribute("aria-current");
+
+          if (href === `#${activeId}`) {
+            link.setAttribute(
+              "aria-current",
+              "true"
+            );
+          }
+        });
+      },
+      {
+        rootMargin: "-30% 0px -55% 0px",
+        threshold: [0.1, 0.3, 0.5]
+      }
+    );
+
+    sections.forEach((section) => {
+      sectionObserver.observe(section);
+    });
+
+    /* =========================================================
+       REVEAL ANIMATION
+    ========================================================= */
+
+    const prefersReducedMotion =
+      window.matchMedia(
+        "(prefers-reduced-motion: reduce)"
+      ).matches;
+
+    const revealElements =
+      document.querySelectorAll(".reveal");
+
+    if (prefersReducedMotion) {
+      revealElements.forEach((element) => {
+        element.classList.add("visible");
+      });
+    } else {
+      const revealObserver =
+        new IntersectionObserver(
+          (entries, observer) => {
+            entries.forEach((entry) => {
+              if (!entry.isIntersecting) {
+                return;
+              }
+
+              entry.target.classList.add("visible");
+              observer.unobserve(entry.target);
+            });
+          },
+          {
+            threshold: 0.12,
+            rootMargin: "0px 0px -35px 0px"
+          }
+        );
+
+      revealElements.forEach((element) => {
+        revealObserver.observe(element);
+      });
+    }
+
+    /* =========================================================
+       CONTACT CONFIGURATION
+    ========================================================= */
+
+    function enableLink(element, href) {
+      element.href = href;
+
+      element.classList.remove("is-disabled");
+      element.removeAttribute("aria-disabled");
+    }
+
+    function keepLinkDisabled(element, label) {
+      element.href = "#contact";
+
+      element.classList.add("is-disabled");
+      element.setAttribute("aria-disabled", "true");
+      element.title = label;
+    }
+
+    function createGmailComposeUrl(subject = "", body = "") {
+      const gmailUrl = new URL(
+        "https://mail.google.com/mail/"
+      );
+
+      gmailUrl.searchParams.set("view", "cm");
+      gmailUrl.searchParams.set("fs", "1");
+      gmailUrl.searchParams.set("to", PROFILE.email.trim());
+
+      if (subject) {
+        gmailUrl.searchParams.set("su", subject);
+      }
+
+      if (body) {
+        gmailUrl.searchParams.set("body", body);
+      }
+
+      return gmailUrl.toString();
+    }
+
+    function configureContactDetails() {
+      if (PROFILE.email.trim()) {
+        emailDisplay.textContent =
+          PROFILE.email.trim();
+
+        emailDisplay.href =
+          createGmailComposeUrl();
+
+        emailDisplay.target = "_blank";
+        emailDisplay.rel = "noopener noreferrer";
+
+        enableLink(
+          emailButton,
+          createGmailComposeUrl()
+        );
+
+        emailButton.target = "_blank";
+        emailButton.rel = "noopener noreferrer";
+      } else {
+        keepLinkDisabled(
+          emailButton,
+          "Add the verified email address in the PROFILE configuration."
+        );
+      }
+
+      if (PROFILE.phone.trim()) {
+        phoneDisplay.textContent =
+          PROFILE.phone.trim();
+
+        const whatsappNumber =
+          PROFILE.phone.replace(/[^\d]/g, "");
+
+        phoneDisplay.href =
+          `https://wa.me/${whatsappNumber}`;
+
+        phoneDisplay.target = "_blank";
+        phoneDisplay.rel = "noopener noreferrer";
+
+        enableLink(
+          whatsappButton,
+          `https://wa.me/${whatsappNumber}`
+        );
+
+        whatsappButton.target = "_blank";
+        whatsappButton.rel = "noopener noreferrer";
+      } else {
+        keepLinkDisabled(
+          whatsappButton,
+          "Add the verified phone number in the PROFILE configuration."
+        );
+      }
+
+      if (PROFILE.linkedin.trim()) {
+        enableLink(
+          linkedinButton,
+          PROFILE.linkedin.trim()
+        );
+
+        linkedinButton.target = "_blank";
+        linkedinButton.rel = "noopener noreferrer";
+      } else {
+        keepLinkDisabled(
+          linkedinButton,
+          "Add the verified LinkedIn profile URL in the PROFILE configuration."
+        );
+      }
+    }
+
+    configureContactDetails();
+
+    /* Prevent deliberately disabled actions from navigating. */
+    [
+      emailButton,
+      whatsappButton,
+      linkedinButton
+    ].forEach((button) => {
+      button.addEventListener("click", (event) => {
+        if (
+          button.getAttribute("aria-disabled") === "true"
+        ) {
+          event.preventDefault();
+        }
+      });
+    });
+
+    /* =========================================================
+       CONTACT FORM
+
+       Opens Gmail Compose in the browser, avoiding dependency
+       on a locally configured desktop email application.
+    ========================================================= */
+
+    contactForm.addEventListener(
+      "submit",
+      (event) => {
+        event.preventDefault();
+
+        formStatus.className = "form-status";
+        formStatus.textContent = "";
+
+        if (!contactForm.checkValidity()) {
+          contactForm.reportValidity();
+          return;
+        }
+
+        if (!PROFILE.email.trim()) {
+          formStatus.classList.add("error");
+
+          formStatus.textContent =
+            "The verified contact email still needs to be added to the PROFILE configuration before this form can send messages.";
+
+          return;
+        }
+
+        const formData =
+          new FormData(contactForm);
+
+        const name =
+          String(formData.get("name")).trim();
+
+        const senderEmail =
+          String(formData.get("email")).trim();
+
+        const subject =
+          String(formData.get("subject")).trim();
+
+        const message =
+          String(formData.get("message")).trim();
+
+        const body = [
+          `Hello Muhammed,`,
+          "",
+          message,
+          "",
+          "—",
+          `Name: ${name}`,
+          `Email: ${senderEmail}`,
+          "",
+          "Sent from the portfolio website."
+        ].join("\n");
+
+        const gmailComposeUrl =
+          createGmailComposeUrl(subject, body);
+
+        formStatus.textContent =
+          "Opening your email application…";
+
+        window.location.href = gmailComposeUrl;
+      }
+    );
+
+    /* =========================================================
+       FOOTER YEAR
+    ========================================================= */
+
+    document.getElementById(
+      "currentYear"
+    ).textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
